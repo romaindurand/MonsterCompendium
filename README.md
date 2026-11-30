@@ -1,6 +1,6 @@
 # MonsterCompendium
 
-Open the bestiary from the claw-marked book in the inventory toolbar. With CraftingBook 1.2.0 or later installed, choose the Monster Compendium tab from CraftingBook’s inventory icon.
+Open the bestiary from the claw-marked book in the inventory toolbar.
 
 The bestiary lists creatures your character has seen, including sightings saved by earlier versions of the mod. Search those creatures by their in-game name. The preset menu filters by biomes you have seen creatures in, factions you have identified, or proven taming ability. Select a creature to see the observations recorded for it.
 
@@ -10,6 +10,10 @@ The bestiary lists creatures your character has seen, including sightings saved 
 - See a tamed creature or look at one with taming progress to learn that it can be tamed.
 
 New observations are highlighted on the page. A line counts as read when it is fully in view. Its highlight lasts for the current visit to the page, and the creature stays marked in the list while any of its observations are still unread. Valheim saves the journal with the character.
+
+## Compatibility
+
+MonsterCompendium works on its own. With [CraftingBook](https://thunderstore.io/c/valheim/p/romaindurand/CraftingBook/) 1.2.1 or later and MonsterCompendium 1.2.0 or later in the same profile, click the CraftingBook inventory icon and select the **Monster Compendium** tab.
 
 ## Installation
 

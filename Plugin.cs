@@ -14,7 +14,7 @@ namespace MonsterCompendium
     {
         internal const string Guid = "fr.romaindurand.monstercompendium";
         private const string CraftingBookGuid = "fr.romaindurand.craftingbook";
-        private const string Version = "1.2.0";
+        private const string Version = "1.2.1";
         private const string SaveKey = Guid + ".journal.v1";
 
         private static readonly Func<Tameable, int> Tameness = AccessTools.MethodDelegate<Func<Tameable, int>>(
