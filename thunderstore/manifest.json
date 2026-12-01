@@ -1,6 +1,6 @@
 {
   "name": "MonsterCompendium",
-  "version_number": "1.2.1",
+  "version_number": "1.2.2",
   "website_url": "",
   "description": "Open an inventory bestiary of creatures you have seen. Discover attacks, biomes, factions, taming and damage responses through your own encounters.",
   "dependencies": ["denikson-BepInExPack_Valheim-5.4.2360"]

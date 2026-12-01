@@ -11,6 +11,20 @@ The bestiary lists creatures your character has seen, including sightings saved 
 
 New observations are highlighted on the page. A line counts as read when it is fully in view. Its highlight lasts for the current visit to the page, and the creature stays marked in the list while any of its observations are still unread. Valheim saves the journal with the character.
 
+## Screenshots
+
+![Greydwarf selected in the bestiary with the Black Forest filter active and its observed levels, biomes, faction, attacks, and damage responses visible](https://raw.githubusercontent.com/romaindurand/MonsterCompendium/main/docs/screenshots/greydwarf-entry.png)
+
+*Greydwarf entry with the Black Forest filter active.*
+
+![Open filter menu with All sighted creatures, Biomes, Factions, and Tameable options below the name search](https://raw.githubusercontent.com/romaindurand/MonsterCompendium/main/docs/screenshots/creature-filters.png)
+
+*Creature search and filter menu.*
+
+![Claw-marked MonsterCompendium book at the right end of the Valheim inventory toolbar](https://raw.githubusercontent.com/romaindurand/MonsterCompendium/main/docs/screenshots/inventory-toolbar.png)
+
+*The claw-marked book opens the bestiary.*
+
 ## Compatibility
 
 MonsterCompendium works on its own. With [CraftingBook](https://thunderstore.io/c/valheim/p/romaindurand/CraftingBook/) 1.2.1 or later and MonsterCompendium 1.2.0 or later in the same profile, click the CraftingBook inventory icon and select the **Monster Compendium** tab.
